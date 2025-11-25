@@ -1,0 +1,1 @@
+# Gestione del magazzino di un negozio
